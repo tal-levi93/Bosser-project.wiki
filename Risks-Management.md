@@ -1,6 +1,9 @@
-**###### Risks Management**
+**#Risks:**
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+|     | Risk's type   |      Risk     |Likely to occur | Response | Severity |
+| --- | ------------- | ------------- | -------------- | -------- | -------- |
+|  1  |               |               |                |          |          |
+|  2  |               |               |                |          |          |
+|  3  |               |               |                |          |          |
+|  4  |               |               |                |          |          |
+|  5  |               |               |                |          |          |
