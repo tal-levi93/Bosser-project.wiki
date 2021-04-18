@@ -6,7 +6,7 @@
 
 ## Related Documentation
 * [Risks Management](https://github.com/tal-levi93/Bosser-project/wiki/Risks-Management#risks)
-* [Inception Planning](https://github.com/tal-levi93/Bosser-project/wiki/Inception-Planning)
+* [UML Diagram](https://github.com/tal-levi93/Bosser-project/wiki/Inception-Planning)
 
 ## Functional Requirements:
 * Support Chrome, Explorer browsers.
