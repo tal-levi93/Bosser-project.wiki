@@ -4,6 +4,9 @@
 ## Class Diagram 
 ![](https://raw.githubusercontent.com/tal-levi93/Bosser-project/main/class%20diagram.png)
 
+## Deployment Diagrams
+
+
 ## Related Documentation
 * [Risks Management](https://github.com/tal-levi93/Bosser-project/wiki/Risks-Management#risks)
 * [Use Case Diagram](https://github.com/tal-levi93/Bosser-project/wiki/Inception-Planning)
